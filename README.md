@@ -1,2 +1,5 @@
-# random-fact-2026-01-03T06-22-21.733Z-722random-fact-2026-01-03T06-22-21.733Z-722
-"Daily unique fact: " + steps.code.$return_value.fact
+# Daily Random Fact
+
+In 1865, the U.S. Secret Service was first established for the specific purpose to combat the counterfeiting of money
+
+*Generated on 2026-01-03T06:22:23.191Z*
